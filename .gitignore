@@ -1,0 +1,23 @@
+# Dependencies and builds
+node_modules/
+dist/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Tooling output
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+
+# Local-only workspace folders
+work/
+outputs/
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
